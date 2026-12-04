@@ -81,6 +81,18 @@ This project has adopted the [Microsoft Open Source Code of Conduct](https://ope
 For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or
 contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
 
+### Squad (optional)
+
+This repository supports [Squad 2.0](https://github.com/github/squad) with GitHub Copilot CLI. From the repository root, with Node.js 22.5+ and an authenticated Copilot CLI:
+
+```sh
+npx --yes @bradygaster/squad-cli@2.0.0 sync --pull
+npx --yes @bradygaster/squad-cli@2.0.0 status
+copilot --agent squad
+```
+
+On the first session, review the team Squad proposes before assigning work. The team configuration lives in `.squad/`; the two-layer backend keeps shared decisions and agent history on `squad-state`. Pull that state with `sync --pull` before collaborating, and use `npx --yes @bradygaster/squad-cli@2.0.0 sync --push` to share updates if you have write access. Keep credentials and private session data out of shared state. Squad does not run automatically in GitHub Actions.
+
 ## Trademarks
 
 This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft 
