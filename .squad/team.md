@@ -14,7 +14,7 @@
 |------|------|---------|--------|
 | Greg | Messaging Engineer | .squad/agents/messaging/charter.md | Active |
 | Clemens | Messaging Systems Architect | .squad/agents/architect/charter.md | Active |
-| Rudolf | Observability Engineer | .squad/agents/observability/charter.md | Active |
+| Ted | Observability Engineer | .squad/agents/observability/charter.md | Active |
 | Mauricio | Test Engineer | .squad/agents/verification/charter.md | Active |
 | Kirsten | API and Release Lead | .squad/agents/compatibility-lead/charter.md | Active |
 

@@ -61,7 +61,7 @@ Generated from `.squad/team.md`, `.squad/routing.md`, the casting registry, and 
 | --- | --- | --- | --- |
 | Greg | Messaging Engineer | edit | — |
 | Clemens | Messaging Systems Architect | advisory | — |
-| Rudolf | Observability Engineer | edit | — |
+| Ted | Observability Engineer | edit | — |
 | Mauricio | Test Engineer | edit | — |
 | Kirsten | API and Release Lead | advisory | — |
 
@@ -75,7 +75,7 @@ Messaging implementation, Messaging architecture and guarantees, Observability, 
 | --- | --- |
 | Messaging implementation | Greg |
 | Messaging architecture and guarantees | Clemens |
-| Observability | Rudolf |
+| Observability | Ted |
 | Verification and test infrastructure | Mauricio |
 | API compatibility and releases | Kirsten |
 

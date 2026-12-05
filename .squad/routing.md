@@ -8,7 +8,7 @@ How to decide who handles what.
 |-----------|----------|----------|
 | Messaging implementation | Greg | Send and receive, batching, retries, failover, lock renewal, settlement, dead-lettering |
 | Messaging architecture and guarantees | Clemens | Delivery semantics, ordering, duplicates, flow control, failure recovery, AMQP and broker contracts |
-| Observability | Rudolf | OpenTelemetry propagation, Prometheus metrics, logging, health probes |
+| Observability | Ted | OpenTelemetry propagation, Prometheus metrics, logging, health probes |
 | Verification and test infrastructure | Mauricio | Race tests, regressions, Azure-backed contract tests, CI wiring for the local module |
 | API compatibility and releases | Kirsten | Public APIs, SDK and Go upgrades, migration notes, release readiness |
 
