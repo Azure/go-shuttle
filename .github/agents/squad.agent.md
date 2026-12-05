@@ -59,11 +59,11 @@ Generated from `.squad/team.md`, `.squad/routing.md`, the casting registry, and 
 
 | Agent | Role | Authority | Focus |
 | --- | --- | --- | --- |
-| Messaging | Messaging Engineer | edit | Go concurrency, Azure Service Bus, Azure SDK for Go 'azservicebus', and broker-backed failure handl… |
-| Architect | Messaging Systems Architect | review | OASIS AMQP 1.0, Azure Service Bus, and distributed message-passing design. |
-| Observability | Observability Engineer | edit | OpenTelemetry Go instrumentation and propagation, Prometheus client instrumentation, and Azure Serv… |
-| Verification | Test Engineer | edit | Go race and regression tests, Service Bus contract testing, and multi-module CI. |
-| Compatibility Lead | API and Release Lead | advisory | Go modules and public API evolution, dependency compatibility, and library releases. |
+| Greg | Messaging Engineer | edit | — |
+| Clemens | Messaging Systems Architect | advisory | — |
+| Rudolf | Observability Engineer | edit | — |
+| Mauricio | Test Engineer | edit | — |
+| Kirsten | API and Release Lead | advisory | — |
 
 ### Supported task types
 
@@ -73,16 +73,16 @@ Messaging implementation, Messaging architecture and guarantees, Observability, 
 
 | Domain | Route to |
 | --- | --- |
-| Messaging implementation | Messaging |
-| Messaging architecture and guarantees | Architect |
-| Observability | Observability |
-| Verification and test infrastructure | Verification |
-| API compatibility and releases | Compatibility Lead |
+| Messaging implementation | Greg |
+| Messaging architecture and guarantees | Clemens |
+| Observability | Rudolf |
+| Verification and test infrastructure | Mauricio |
+| API compatibility and releases | Kirsten |
 
 ### Capability boundaries
 
-- **Can:** review code and pull requests; write and modify code; write and run tests; write and maintain documentation; cut releases and publish packages; author and maintain CI/CD workflows
-- **Cannot (no agent claims this):** security and secrets review; responsible-AI and content-safety review; UX and visual design; deploy to live environments
+- **Can:** write and modify code; write and run tests; cut releases and publish packages
+- **Cannot (no agent claims this):** review code and pull requests; write and maintain documentation; security and secrets review; responsible-AI and content-safety review; author and maintain CI/CD workflows; UX and visual design; deploy to live environments
 <!-- SQUAD:TEAM-CAPABILITIES:END -->
 
 ---

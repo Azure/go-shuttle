@@ -12,11 +12,11 @@
 
 | Name | Role | Charter | Status |
 |------|------|---------|--------|
-| Messaging | Messaging Engineer | .squad/agents/messaging/charter.md | Active |
-| Architect | Messaging Systems Architect | .squad/agents/architect/charter.md | Active |
-| Observability | Observability Engineer | .squad/agents/observability/charter.md | Active |
-| Verification | Test Engineer | .squad/agents/verification/charter.md | Active |
-| Compatibility Lead | API and Release Lead | .squad/agents/compatibility-lead/charter.md | Active |
+| Greg | Messaging Engineer | .squad/agents/messaging/charter.md | Active |
+| Clemens | Messaging Systems Architect | .squad/agents/architect/charter.md | Active |
+| Rudolf | Observability Engineer | .squad/agents/observability/charter.md | Active |
+| Mauricio | Test Engineer | .squad/agents/verification/charter.md | Active |
+| Kirsten | API and Release Lead | .squad/agents/compatibility-lead/charter.md | Active |
 
 ## Built-in Support
 

@@ -3,6 +3,10 @@
     {
       "universe": "descriptive",
       "used_at": "2026-12-05T04:24:57.484+00:00"
+    },
+    {
+      "universe": "user-named",
+      "used_at": "2026-12-05T04:38:56.787+00:00"
     }
   ],
   "assignment_cast_snapshots": {
@@ -16,8 +20,19 @@
         "compatibility-lead"
       ],
       "created_at": "2026-12-05T04:24:57.484+00:00"
+    },
+    "c910f620-c2d6-43e6-a9d4-32dc18e608ea": {
+      "universe": "user-named",
+      "agents": [
+        "messaging",
+        "architect",
+        "observability",
+        "verification",
+        "compatibility-lead"
+      ],
+      "created_at": "2026-12-05T04:38:56.787+00:00"
     }
   },
-  "transaction_id": "f9127e3d-93cd-4c39-92ca-2f44ea3762df",
-  "registry_revision": 2
+  "transaction_id": "d259c3bc-0c89-48b0-b159-7d0842386925",
+  "registry_revision": 3
 }

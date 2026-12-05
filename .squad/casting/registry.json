@@ -1,59 +1,59 @@
 {
   "schema": "squad-agent-provenance/v1",
   "schema_version": 1,
-  "revision": 2,
-  "generated_at": "2026-12-05T04:24:57.484+00:00",
+  "revision": 3,
+  "generated_at": "2026-12-05T04:38:56.787+00:00",
   "agents": {
     "messaging": {
-      "display_name": "Messaging",
-      "persistent_name": "Messaging",
+      "display_name": "Greg",
+      "persistent_name": "Greg",
       "role": "Messaging Engineer",
-      "universe": "descriptive",
+      "universe": "user-named",
       "status": "active",
       "created_at": "2026-12-05T04:24:57.484+00:00",
-      "updated_at": "2026-12-05T04:24:57.484+00:00",
+      "updated_at": "2026-12-05T04:38:56.787+00:00",
       "legacy_named": false
     },
     "architect": {
-      "display_name": "Architect",
-      "persistent_name": "Architect",
+      "display_name": "Clemens",
+      "persistent_name": "Clemens",
       "role": "Messaging Systems Architect",
-      "universe": "descriptive",
+      "universe": "user-named",
       "status": "active",
       "created_at": "2026-12-05T04:24:57.484+00:00",
-      "updated_at": "2026-12-05T04:24:57.484+00:00",
+      "updated_at": "2026-12-05T04:38:56.787+00:00",
       "legacy_named": false
     },
     "observability": {
-      "display_name": "Observability",
-      "persistent_name": "Observability",
+      "display_name": "Rudolf",
+      "persistent_name": "Rudolf",
       "role": "Observability Engineer",
-      "universe": "descriptive",
+      "universe": "user-named",
       "status": "active",
       "created_at": "2026-12-05T04:24:57.484+00:00",
-      "updated_at": "2026-12-05T04:24:57.484+00:00",
+      "updated_at": "2026-12-05T04:38:56.787+00:00",
       "legacy_named": false
     },
     "verification": {
-      "display_name": "Verification",
-      "persistent_name": "Verification",
+      "display_name": "Mauricio",
+      "persistent_name": "Mauricio",
       "role": "Test Engineer",
-      "universe": "descriptive",
+      "universe": "user-named",
       "status": "active",
       "created_at": "2026-12-05T04:24:57.484+00:00",
-      "updated_at": "2026-12-05T04:24:57.484+00:00",
+      "updated_at": "2026-12-05T04:38:56.787+00:00",
       "legacy_named": false
     },
     "compatibility-lead": {
-      "display_name": "Compatibility Lead",
-      "persistent_name": "Compatibility Lead",
+      "display_name": "Kirsten",
+      "persistent_name": "Kirsten",
       "role": "API and Release Lead",
-      "universe": "descriptive",
+      "universe": "user-named",
       "status": "active",
       "created_at": "2026-12-05T04:24:57.484+00:00",
-      "updated_at": "2026-12-05T04:24:57.484+00:00",
+      "updated_at": "2026-12-05T04:38:56.787+00:00",
       "legacy_named": false
     }
   },
-  "transaction_id": "f9127e3d-93cd-4c39-92ca-2f44ea3762df"
+  "transaction_id": "d259c3bc-0c89-48b0-b159-7d0842386925"
 }
