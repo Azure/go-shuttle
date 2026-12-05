@@ -6,30 +6,30 @@ How to decide who handles what.
 
 | Work Type | Route To | Examples |
 |-----------|----------|----------|
-
-Preset installation adds concrete routes for the configured team. Add or edit rows
-here only when their agent names also exist in the casting registry.
+| Messaging implementation | Greg | Send and receive, batching, retries, failover, lock renewal, settlement, dead-lettering |
+| Messaging architecture and guarantees | Clemens | Delivery semantics, ordering, duplicates, flow control, failure recovery, AMQP and broker contracts |
+| Observability | Ted | OpenTelemetry propagation, Prometheus metrics, logging, health probes |
+| Verification and test infrastructure | Mauricio | Race tests, regressions, Azure-backed contract tests, CI wiring for the local module |
+| API compatibility and releases | Kirsten | Public APIs, SDK and Go upgrades, migration notes, release readiness |
 
 ## Issue Routing
 
 | Label | Action | Who |
 |-------|--------|-----|
-| `squad` | Triage: analyze issue, assign `squad:{member}` label | Lead |
+| `squad` | Triage: analyze issue, assign `squad:{member}` label | Kirsten |
 | `squad:{name}` | Pick up issue and complete the work | Named member |
 
 ### How Issue Assignment Works
 
-1. When a GitHub issue gets the `squad` label, the **Lead** triages it — analyzing content, assigning the right `squad:{member}` label, and commenting with triage notes.
+1. When a GitHub issue gets the `squad` label, **Kirsten** triages it, assigns the right `squad:{member}` label, and comments with triage notes.
 2. When a `squad:{member}` label is applied, that member picks up the issue in their next session.
 3. Members can reassign by removing their label and adding another member's label.
-4. The `squad` label is the "inbox" — untriaged issues waiting for Lead review.
+4. The `squad` label is the inbox for untriaged issues.
 
 ## Rules
 
-1. **Eager by default** — spawn all agents who could usefully start work, including anticipatory downstream work.
-2. **Scribe always runs** after substantial work, always as `mode: "background"`. Never blocks.
-3. **Quick facts → coordinator answers directly.** Don't spawn an agent for "what port does the server run on?"
-4. **When two agents could handle it**, pick the one whose domain is the primary concern.
-5. **"Team, ..." → fan-out.** Spawn all relevant agents in parallel as `mode: "background"`.
-6. **Anticipate downstream work.** If a feature is being built, spawn the tester to write test cases from requirements simultaneously.
-7. **Issue-labeled work** — when a `squad:{member}` label is applied to an issue, route to that member. The Lead handles all `squad` (base label) triage.
+1. Pick one accountable owner per outcome. Add collaborators only for a specific need.
+2. Bring in Clemens when a change alters messaging semantics or proposes a new caller-visible guarantee, not for routine fixes.
+3. Keep regression tests with implementation work; route independent contract coverage and test infrastructure to Mauricio.
+4. Route upgrade and release work to Kirsten; involve the affected specialist when an upgrade changes behavior.
+5. The coordinator answers quick factual questions directly.
