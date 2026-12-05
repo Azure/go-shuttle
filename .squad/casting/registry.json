@@ -1,8 +1,59 @@
 {
   "schema": "squad-agent-provenance/v1",
   "schema_version": 1,
-  "revision": 1,
-  "generated_at": "1970-01-01T00:00:00.000Z",
-  "agents": {},
-  "transaction_id": "8f89d265-ce8e-40aa-980c-229d5a5557ce"
+  "revision": 2,
+  "generated_at": "2026-12-05T04:24:57.484+00:00",
+  "agents": {
+    "messaging": {
+      "display_name": "Messaging",
+      "persistent_name": "Messaging",
+      "role": "Messaging Engineer",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-05T04:24:57.484+00:00",
+      "updated_at": "2026-12-05T04:24:57.484+00:00",
+      "legacy_named": false
+    },
+    "architect": {
+      "display_name": "Architect",
+      "persistent_name": "Architect",
+      "role": "Messaging Systems Architect",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-05T04:24:57.484+00:00",
+      "updated_at": "2026-12-05T04:24:57.484+00:00",
+      "legacy_named": false
+    },
+    "observability": {
+      "display_name": "Observability",
+      "persistent_name": "Observability",
+      "role": "Observability Engineer",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-05T04:24:57.484+00:00",
+      "updated_at": "2026-12-05T04:24:57.484+00:00",
+      "legacy_named": false
+    },
+    "verification": {
+      "display_name": "Verification",
+      "persistent_name": "Verification",
+      "role": "Test Engineer",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-05T04:24:57.484+00:00",
+      "updated_at": "2026-12-05T04:24:57.484+00:00",
+      "legacy_named": false
+    },
+    "compatibility-lead": {
+      "display_name": "Compatibility Lead",
+      "persistent_name": "Compatibility Lead",
+      "role": "API and Release Lead",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-05T04:24:57.484+00:00",
+      "updated_at": "2026-12-05T04:24:57.484+00:00",
+      "legacy_named": false
+    }
+  },
+  "transaction_id": "f9127e3d-93cd-4c39-92ca-2f44ea3762df"
 }

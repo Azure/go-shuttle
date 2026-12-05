@@ -1,6 +1,23 @@
 {
-  "universe_usage_history": [],
-  "assignment_cast_snapshots": {},
-  "transaction_id": "8f89d265-ce8e-40aa-980c-229d5a5557ce",
-  "registry_revision": 1
+  "universe_usage_history": [
+    {
+      "universe": "descriptive",
+      "used_at": "2026-12-05T04:24:57.484+00:00"
+    }
+  ],
+  "assignment_cast_snapshots": {
+    "327f75f2-2990-4b5f-8727-b81588aa1351": {
+      "universe": "descriptive",
+      "agents": [
+        "messaging",
+        "architect",
+        "observability",
+        "verification",
+        "compatibility-lead"
+      ],
+      "created_at": "2026-12-05T04:24:57.484+00:00"
+    }
+  },
+  "transaction_id": "f9127e3d-93cd-4c39-92ca-2f44ea3762df",
+  "registry_revision": 2
 }
